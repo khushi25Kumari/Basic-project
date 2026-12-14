@@ -1,0 +1,57 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f3f5;
+}
+
+h1 {
+    text-align: center;
+    margin: 30px;
+    color: #541747;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    margin: auto;
+    background-color: rgb(140, 143, 95);
+    display: flex;
+    flex-wrap: wrap;
+   
+    gap: 25px;
+}
+
+/* Individual Items */
+.item {
+    width: calc((100% - 50px) / 3);
+    background-color: rgb(210, 188, 235);
+    border-radius: 10px;
+   
+}
+
+
+
+/* Image */
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: fill;
+}
+
+/* Heading */
+.item h2 {
+    padding: 15px;
+    color: #172554;
+}
+
+/* Paragraph */
+.item p {
+    padding: 0 15px 20px;
+    color: #555;
+    line-height: 1.6;
+} */
